@@ -4,36 +4,229 @@
    ========================================================== */
 
 /* ---------- Estilos generales ---------- */
+
+/* Selector universal */
 * {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
+/* Selector de etiqueta */
 body {
-    font-family: Arial, sans-serif;
+    font-family: Arial, Helvetica, sans-serif;
     background-color: #f4f4f4;
     color: #333333;
 }
 
+p {
+    font-size: 16px;
+    font-style: normal;
+    line-height: 1.8;
+    word-spacing: 2px;
+}
+
+/* Selector agrupado */
+h1, h2, h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #0d5c3a;
+}
+
+h2 {
+    font-size: 30px;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-size: 22px;
+    margin: 25px 0 12px;
+}
+
+/* Contenedor principal: ancho, ancho máximo y centrado con margin auto */
+.contenedor {
+    width: 90%;
+    max-width: 1100px;
+    height: auto;
+    margin: 30px auto;
+}
+
+section {
+    background-color: #ffffff;
+    padding: 30px 40px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    border-top: 6px solid #0d5c3a;
+}
+
+/* Selector descendiente */
+section p {
+    color: #444444;
+    margin-bottom: 12px;
+}
+
+/* Selector hermano adyacente: el primer párrafo que sigue a un h2 */
+h2 + p {
+    font-size: 19px;
+    color: #555555;
+    text-align: center;
+    font-style: italic;
+}
+
+/* Selector de hermanos generales: todos los párrafos hermanos posteriores a un h2 */
+h2 ~ p {
+    letter-spacing: 0.3px;
+}
+
+/* Selector de clase */
+.destacado {
+    color: hsl(25, 80%, 45%);
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* Enlaces del contenido */
+a {
+    color: #0d5c3a;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #e67e22;
+    text-decoration: underline;
+}
+
 /* ---------- Encabezado y navegación ---------- */
-header {
+.encabezado {
+    background-image: url("../imagenes/fondo.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: scroll;
     background-color: #0d5c3a;
     color: white;
-    padding: 25px;
+    padding: 30px 20px 0;
     text-align: center;
+    border-bottom: 8px solid rgb(244, 196, 48);
 }
 
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 10px;
+.logo {
+    width: 110px;
+    height: auto;
 }
 
-nav a:hover {
+.portada {
+    background-color: rgba(0, 0, 0, 0.55);
+    width: 80%;
+    max-width: 720px;
+    margin: 15px auto 30px;
+    padding: 20px;
+    border: 2px dashed rgba(255, 255, 255, 0.6);
+    border-radius: 15px;
+}
+
+h1 {
+    color: rgb(255, 255, 255);
+    font-size: 44px;
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.lema {
     color: #f4c430;
+    font-size: 18px;
+    font-style: italic;
+}
+
+/* Margen negativo: la barra ocupa todo el ancho pese al padding del encabezado */
+nav {
+    background-color: rgba(13, 92, 58, 0.92);
+    padding: 15px 10px;
+    margin: 0 -20px;
+}
+
+/* Selector hijo directo */
+nav > a {
+    color: white;
+    font-size: 15px;
+    text-decoration: none;
+    text-transform: uppercase;
+    padding: 8px 16px;
+    margin: 0 4px;
+    border: 2px solid transparent;
+    border-radius: 20px;
+}
+
+nav > a:hover {
+    color: #0d5c3a;
+    background-color: #f4c430;
+    border-color: white;
+    text-decoration: none;
+}
+
+nav > a:active {
+    background-color: white;
 }
 
 /* ---------- Sección Nosotros ---------- */
+
+/* Selector de ID */
+#nosotros {
+    background-color: #eef6f0;
+}
+
+.valores {
+    padding-left: 40px;
+}
+
+.valores li {
+    padding: 8px 12px;
+    margin-bottom: 6px;
+    background-color: white;
+    border-left: 5px solid #0d5c3a;
+    border-radius: 0 8px 8px 0;
+}
+
+/* Pseudoclases estructurales */
+.valores li:first-child {
+    color: green;
+    font-weight: bold;
+}
+
+.valores li:nth-child(2) {
+    background-color: #eeeeee;
+}
+
+/* Rojo achiote, color tradicional del pueblo tsáchila */
+.valores li:last-child {
+    color: #c0392b;
+    font-weight: bold;
+}
+
+.foto-centrada {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.imagen {
+    width: 540px;
+    height: auto;
+    min-width: 150px;
+    max-width: 100%;
+    min-height: 100px;
+    max-height: 400px;
+    border: 5px double #0d5c3a;
+    border-radius: 10px;
+}
+
+.imagen:hover {
+    opacity: 0.85;
+    border-color: #f4c430;
+}
 
 
 /* ---------- Sección Categorías (servicios) ---------- */
