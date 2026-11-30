@@ -230,9 +230,92 @@ nav > a:active {
 
 
 /* ---------- Sección Categorías (servicios) ---------- */
+.tarjeta {
+    border-width: 2px;
+    border-style: solid;
+    border-color: #0d5c3a;
+    border-radius: 12px;
+    background-color: #fafafa;
+    width: 90%;
+    margin: 20px auto;
+    margin-top: 15px;
+    margin-bottom: 25px;
+    padding: 20px 25px;
+}
+
+.tarjeta h3 {
+    margin-top: 0;
+}
+
+.tarjeta-formacion {
+    border-style: dashed;
+}
+
+.tarjeta-competencia {
+    border-width: 5px;
+    border-style: double;
+}
+
+.tarjeta:hover {
+    background-color: #fff8e1;
+    border-color: #f4c430;
+}
+
+table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #333333;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #0d5c3a;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+tr:nth-child(even) {
+    background-color: #eeeeee;
+}
+
+tr:hover {
+    background-color: hsl(45, 90%, 85%);
+}
+
+td:first-child {
+    font-weight: bold;
+    color: #0d5c3a;
+}
+
+td:last-child {
+    font-weight: bold;
+    color: #c0392b;
+}
 
 
 /* ---------- Galería ---------- */
+.galeria {
+    text-align: center;
+}
+
+.galeria img {
+    width: 300px;
+    height: 200px;
+    margin: 10px;
+    border: 3px solid #cccccc;
+    border-radius: 10px;
+}
+
+.galeria img:hover {
+    opacity: 0.7;
+    border-color: #e67e22;
+}
 
 
 /* ---------- Contacto ---------- */
