@@ -1,0 +1,54 @@
+/* ==========================================================
+   Semillero Tsáchila - Hoja de estilos externa
+   Autor: Manfred Armijos
+   ========================================================== */
+
+/* ---------- Estilos generales ---------- */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333333;
+}
+
+/* ---------- Encabezado y navegación ---------- */
+header {
+    background-color: #0d5c3a;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: #f4c430;
+}
+
+/* ---------- Sección Nosotros ---------- */
+
+
+/* ---------- Sección Categorías (servicios) ---------- */
+
+
+/* ---------- Galería ---------- */
+
+
+/* ---------- Contacto ---------- */
+
+
+/* ---------- Pie de página ---------- */
+footer {
+    background-color: #0d5c3a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
