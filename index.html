@@ -9,40 +9,215 @@
 </head>
 <body>
 
-    <header id="inicio">
-        <h1>Semillero Tsáchila</h1>
+    <header id="inicio" class="encabezado">
+        <a href="#inicio">
+            <img src="imagenes/logo.png" alt="Escudo de la escuela de fútbol Semillero Tsáchila" class="logo">
+        </a>
+
+        <div class="portada">
+            <h1>Semillero Tsáchila</h1>
+            <p class="lema">Escuela de fútbol formativo · Santo Domingo de los Tsáchilas, Ecuador</p>
+        </div>
 
         <nav>
             <a href="#inicio">Inicio</a>
             <a href="#nosotros">Nosotros</a>
             <a href="#servicios">Categorías</a>
             <a href="#galeria">Galería</a>
+            <a href="#torneos">Torneos</a>
             <a href="#contacto">Contacto</a>
         </nav>
     </header>
 
-    <main>
+    <main class="contenedor">
         <section id="nosotros">
             <h2>Bienvenidos</h2>
-            <p>Escuela de fútbol formativo en Santo Domingo de los Tsáchilas.</p>
+            <p>Formamos futbolistas y, sobre todo, buenas personas desde los 5 hasta los 16 años.</p>
+            <p>Semillero Tsáchila es una escuela de fútbol formativo de Santo Domingo de los Tsáchilas que
+                trabaja <span class="destacado">desde 2018</span> con niñas, niños y adolescentes de la ciudad y de
+                sus parroquias rurales. Entrenamos en canchas de césped sintético con grupos reducidos, para que
+                cada jugador reciba atención personalizada del cuerpo técnico.</p>
+            <p>Nuestro método combina la técnica individual, la táctica colectiva y la preparación física
+                adaptada a cada edad, siempre con el juego como punto de partida y con el acompañamiento de las
+                familias.</p>
+
+            <h3>Nuestros valores</h3>
+            <ul class="valores">
+                <li>Disciplina dentro y fuera de la cancha</li>
+                <li>Respeto a compañeros, rivales y árbitros</li>
+                <li>Trabajo en equipo</li>
+                <li>Juego limpio en cada partido</li>
+                <li>Orgullo por la identidad tsáchila</li>
+            </ul>
+
+            <div class="foto-centrada">
+                <a href="https://www.fef.ec/" target="_blank" rel="noopener noreferrer">
+                    <img src="imagenes/equipo.jpg" alt="Equipo infantil de fútbol escuchando a su entrenador" class="imagen">
+                </a>
+                <p>Seguimos los lineamientos formativos de la
+                    <a href="https://www.fef.ec/" target="_blank" rel="noopener noreferrer">Federación Ecuatoriana de Fútbol</a>.</p>
+            </div>
         </section>
 
         <section id="servicios">
             <h2>Nuestras categorías</h2>
             <p>Conoce los grupos de entrenamiento por edad.</p>
+
+            <div class="tarjeta">
+                <h3>Iniciación (5 a 8 años)</h3>
+                <p>Juegos de coordinación, conducción del balón y primeros pases. El objetivo es que el niño
+                    disfrute el fútbol, aprenda a compartir y desarrolle su motricidad.</p>
+            </div>
+
+            <div class="tarjeta tarjeta-formacion">
+                <h3>Formación (9 a 12 años)</h3>
+                <p>Fundamentos técnicos, posiciones en la cancha y partidos reducidos. Se introducen nociones
+                    tácticas básicas y hábitos de alimentación e hidratación.</p>
+            </div>
+
+            <div class="tarjeta tarjeta-competencia">
+                <h3>Competencia (13 a 16 años)</h3>
+                <p>Preparación física, táctica colectiva y participación en torneos provinciales e
+                    interescolares, con seguimiento del rendimiento de cada jugador.</p>
+            </div>
+
+            <h3>Horarios y mensualidades</h3>
+            <table>
+                <tr>
+                    <th>Categoría</th>
+                    <th>Edades</th>
+                    <th>Horario</th>
+                    <th>Mensualidad</th>
+                </tr>
+                <tr>
+                    <td>Sub-6</td>
+                    <td>5 y 6 años</td>
+                    <td>Sábados 08:00 - 09:30</td>
+                    <td>$20</td>
+                </tr>
+                <tr>
+                    <td>Sub-8</td>
+                    <td>7 y 8 años</td>
+                    <td>Martes y jueves 15:00 - 16:30</td>
+                    <td>$20</td>
+                </tr>
+                <tr>
+                    <td>Sub-10</td>
+                    <td>9 y 10 años</td>
+                    <td>Lunes y miércoles 15:00 - 16:30</td>
+                    <td>$25</td>
+                </tr>
+                <tr>
+                    <td>Sub-12</td>
+                    <td>11 y 12 años</td>
+                    <td>Martes y jueves 16:30 - 18:00</td>
+                    <td>$25</td>
+                </tr>
+                <tr>
+                    <td>Sub-14</td>
+                    <td>13 y 14 años</td>
+                    <td>Lunes, miércoles y viernes 16:30 - 18:00</td>
+                    <td>$30</td>
+                </tr>
+                <tr>
+                    <td>Sub-16</td>
+                    <td>15 y 16 años</td>
+                    <td>Lunes, miércoles y viernes 18:00 - 19:30</td>
+                    <td>$30</td>
+                </tr>
+            </table>
         </section>
 
         <section id="galeria">
             <h2>Nuestra galería</h2>
+            <p>Momentos de entrenamientos y partidos de nuestros semilleros.</p>
+
+            <div class="galeria">
+                <img src="imagenes/imagen1.jpg" alt="Niño corriendo hacia el balón frente al arco">
+                <img src="imagenes/imagen2.jpg" alt="Entrenador dando indicaciones a jugadores sentados en la cancha">
+                <img src="imagenes/imagen3.jpg" alt="Jugador infantil controlando el balón en el aire">
+                <img src="imagenes/imagen4.jpg" alt="Niño pateando el balón durante un entrenamiento">
+                <img src="imagenes/imagen5.jpg" alt="Dos jugadores disputando el balón en un partido">
+                <img src="imagenes/imagen6.jpg" alt="Balones y conos preparados para el entrenamiento">
+            </div>
+        </section>
+
+        <section id="torneos">
+            <div class="torneo-caja">
+                <h2>Copa Semillero Tsáchila</h2>
+                <p>Cada mes de agosto organizamos un torneo interescuelas abierto a toda la provincia.</p>
+                <p>La Copa Semillero Tsáchila reúne a más de veinte equipos de las categorías Sub-8 a Sub-14
+                    provenientes de Santo Domingo, La Concordia y las parroquias rurales. Durante tres fines de
+                    semana los partidos se juegan en canchas sintéticas de la ciudad y cada encuentro termina con
+                    un saludo entre ambos equipos y sus familias.</p>
+                <p>Más allá del resultado, el torneo premia el <span class="destacado">juego limpio</span>:
+                    los árbitros califican el comportamiento de jugadores, entrenadores y barras, y el equipo con
+                    mejor puntaje recibe el trofeo al espíritu deportivo, el más valorado por nuestros jugadores.</p>
+
+                <h3>Palmarés de la escuela</h3>
+                <ol class="palmares">
+                    <li>Campeones Sub-12, Copa Semillero Tsáchila 2025</li>
+                    <li>Subcampeones Sub-10, Torneo Interescolar Provincial 2025</li>
+                    <li>Trofeo al juego limpio, Copa Semillero Tsáchila 2024</li>
+                </ol>
+
+                <div class="torneo-fotos">
+                    <img src="imagenes/torneo1.jpg" alt="Niños celebrando con el trofeo del torneo">
+                    <img src="imagenes/torneo2.jpg" alt="Equipo infantil abrazado antes de un partido">
+                </div>
+
+                <p class="centrado">
+                    <a href="https://es.wikipedia.org/wiki/F%C3%BAtbol_en_Ecuador" target="_blank"
+                        rel="noopener noreferrer" class="boton-externo">Conoce la historia del fútbol en Ecuador</a>
+                </p>
+            </div>
         </section>
 
         <section id="contacto">
             <h2>Contáctanos</h2>
+            <p>Inscribe a tu hijo o hija y agenda una clase de prueba gratuita.</p>
+
+            <form>
+                <label for="representante">Nombre del representante:</label>
+                <input type="text" id="representante" name="representante" placeholder="Ingrese su nombre">
+
+                <label for="jugador">Nombre del niño o niña:</label>
+                <input type="text" id="jugador" name="jugador" placeholder="Ingrese el nombre del jugador">
+
+                <label for="edad">Edad:</label>
+                <input type="number" id="edad" name="edad" min="5" max="16" placeholder="Entre 5 y 16 años">
+
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" name="correo" placeholder="Ingrese su correo">
+
+                <label for="telefono">Teléfono:</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="Ingrese su teléfono">
+
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escriba su mensaje"></textarea>
+
+                <button type="submit">Enviar</button>
+                <button type="reset">Limpiar</button>
+            </form>
+
+            <h3>Enlaces de interés</h3>
+            <ul class="enlaces">
+                <li><a href="https://www.deporte.gob.ec/" target="_blank" rel="noopener noreferrer">Ministerio del Deporte del Ecuador</a></li>
+                <li><a href="https://es.wikipedia.org/wiki/Provincia_de_Santo_Domingo_de_los_Ts%C3%A1chilas" target="_blank" rel="noopener noreferrer">Provincia de Santo Domingo de los Tsáchilas</a></li>
+                <li><a href="https://www.santodomingo.gob.ec/" target="_blank" rel="noopener noreferrer">GAD Municipal de Santo Domingo</a></li>
+            </ul>
+
+            <div class="foto-enlace">
+                <a href="https://www.deporte.gob.ec/" target="_blank" rel="noopener noreferrer">
+                    <img src="imagenes/balones.jpg" alt="Balones de fútbol alineados junto a la cancha">
+                </a>
+            </div>
         </section>
     </main>
 
     <footer>
-        <p>© 2026 Semillero Tsáchila</p>
+        <p>© 2026 Semillero Tsáchila · Santo Domingo de los Tsáchilas, Ecuador</p>
+        <p>Sitio desarrollado por Manfred Armijos para Fundamentos de Sistemas Web (ESPE).</p>
     </footer>
 
 </body>
