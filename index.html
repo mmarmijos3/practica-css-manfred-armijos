@@ -143,11 +143,49 @@
 
         <section id="contacto">
             <h2>Contáctanos</h2>
+            <p>Inscribe a tu hijo o hija y agenda una clase de prueba gratuita.</p>
+
+            <form>
+                <label for="representante">Nombre del representante:</label>
+                <input type="text" id="representante" name="representante" placeholder="Ingrese su nombre">
+
+                <label for="jugador">Nombre del niño o niña:</label>
+                <input type="text" id="jugador" name="jugador" placeholder="Ingrese el nombre del jugador">
+
+                <label for="edad">Edad:</label>
+                <input type="number" id="edad" name="edad" min="5" max="16" placeholder="Entre 5 y 16 años">
+
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" name="correo" placeholder="Ingrese su correo">
+
+                <label for="telefono">Teléfono:</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="Ingrese su teléfono">
+
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escriba su mensaje"></textarea>
+
+                <button type="submit">Enviar</button>
+                <button type="reset">Limpiar</button>
+            </form>
+
+            <h3>Enlaces de interés</h3>
+            <ul class="enlaces">
+                <li><a href="https://www.deporte.gob.ec/" target="_blank" rel="noopener noreferrer">Ministerio del Deporte del Ecuador</a></li>
+                <li><a href="https://es.wikipedia.org/wiki/Provincia_de_Santo_Domingo_de_los_Ts%C3%A1chilas" target="_blank" rel="noopener noreferrer">Provincia de Santo Domingo de los Tsáchilas</a></li>
+                <li><a href="https://www.santodomingo.gob.ec/" target="_blank" rel="noopener noreferrer">GAD Municipal de Santo Domingo</a></li>
+            </ul>
+
+            <div class="foto-enlace">
+                <a href="https://www.deporte.gob.ec/" target="_blank" rel="noopener noreferrer">
+                    <img src="imagenes/balones.jpg" alt="Balones de fútbol alineados junto a la cancha">
+                </a>
+            </div>
         </section>
     </main>
 
     <footer>
-        <p>© 2026 Semillero Tsáchila</p>
+        <p>© 2026 Semillero Tsáchila · Santo Domingo de los Tsáchilas, Ecuador</p>
+        <p>Sitio desarrollado por Manfred Armijos para Fundamentos de Sistemas Web (ESPE).</p>
     </footer>
 
 </body>
